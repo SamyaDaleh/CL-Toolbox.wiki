@@ -31,16 +31,23 @@ Kallmeyer, Laura: A* Parsing (Parsing). Düsseldorf, Wintersemester 16/17. URL [
 ### CYK for TAG
 
 Kallmeyer, Laura: Parsing beyond context-free grammars. Heidelberg : Springer, 2010 (Cognitive technologies). – ISBN 978-3-642-14845-3 S. 78-82
+
 Kallmeyer, Laura: Tree Adjoining Grammar Parsing (Parsing Beyond Context-Free Grammars). Düsseldorf, Sommersemester 2016. URL [https://user.phil.hhu.de/~kallmeyer/ParsingBeyondCFG/tag-parsing.pdf](https://user.phil.hhu.de/~kallmeyer/ParsingBeyondCFG/tag-parsing.pdf) – last checked 2017-27-05 p. 11-19
 
 ### Earley for TAG
 
 Kallmeyer, Laura: Parsing beyond context-free grammars. Heidelberg : Springer, 2010 (Cognitive technologies). – ISBN 978-3-642-14845-3 S. 85-90
+
 Kallmeyer, Laura: Tree Adjoining Grammar Parsing (Parsing Beyond Context-Free Grammars). Düsseldorf, Sommersemester 2016. URL [https://user.phil.hhu.de/~kallmeyer/ParsingBeyondCFG/tag-parsing.pdf](https://user.phil.hhu.de/~kallmeyer/ParsingBeyondCFG/tag-parsing.pdf) – last checked 2017-27-05 p. 28-36
+
+### CYK for sRCG
+
+Kallmeyer, Laura: LCFRS Parsing (Parsing Beyond Context-Free Grammars). Düsseldorf, Sommersemester 2016. URL [https://user.phil.hhu.de/~kallmeyer/ParsingBeyondCFG/lcfrs-parsing.pdf](https://user.phil.hhu.de/~kallmeyer/ParsingBeyondCFG/lcfrs-parsing.pdf) – last checked 2017-27-05 p. 8
 
 ### Earley for sRCG
 
 Kallmeyer, Laura: Parsing beyond context-free grammars. Heidelberg : Springer, 2010 (Cognitive technologies). – ISBN 978-3-642-14845-3 p. 151-153
+
 Kallmeyer, Laura: LCFRS Parsing (Parsing Beyond Context-Free Grammars). Düsseldorf, Sommersemester 2016. URL [https://user.phil.hhu.de/~kallmeyer/ParsingBeyondCFG/lcfrs-parsing.pdf](https://user.phil.hhu.de/~kallmeyer/ParsingBeyondCFG/lcfrs-parsing.pdf) – last checked 2017-27-05 p. 16-22
 
 ## Tree String Format
