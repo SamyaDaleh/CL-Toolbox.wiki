@@ -24,6 +24,10 @@ Kallmeyer, Laura: Parsing as Deduction (Parsing). Düsseldorf, Wintersemester 16
 
 Kallmeyer, Laura: Shift Reduce Parsing (Parsing). Düsseldorf, Wintersemester 16/17. URL [https://user.phil.hhu.de/~kallmeyer/Parsing/shift-reduce.pdf](https://user.phil.hhu.de/~kallmeyer/Parsing/shift-reduce.pdf) – last checked 2017-05-27, p. 12
 
+### Unger for CFG
+
+Kallmeyer, Laura: Parsing as Deduction (Parsing). Düsseldorf, Wintersemester 16/17. URL [https://user.phil.hhu.de/~kallmeyer/Parsing/deduction.pdf](https://user.phil.hhu.de/~kallmeyer/Parsing/deduction.pdf) – last checked 2017-06-15, p. 12-13
+
 ### A* for PCFG
 
 Kallmeyer, Laura: A* Parsing (Parsing). Düsseldorf, Wintersemester 16/17. URL [https://user.phil.hhu.de/~kallmeyer/Parsing/a-star-parsing.pdf](https://user.phil.hhu.de/~kallmeyer/Parsing/a-star-parsing.pdf) – last checked 2017-05-27, p. 18
