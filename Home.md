@@ -1,1 +1,1 @@
-Here is my place to store additional information about how my toolbox works, what doesn't fit into the javadoc comments.
+Nothing to see here. See /doc/doc.md for information and details about this project.
